@@ -10,7 +10,7 @@ This repository documents my journey in **Artificial Intelligence, Machine Learn
 
 ## 🚀 About Me
 
-I am an **AI and Machine Learning professional** with a growing foundation in Python, SQL, data analysis, and machine learning.
+I am an **aspiring AI and Machine Learning professional** with a growing foundation in Python, SQL, data analysis, and machine learning.
 
 I enjoy working with data to uncover meaningful insights, building predictive models, analyzing real-world problems, and exploring how artificial intelligence can be applied to develop practical technology solutions.
 
@@ -75,7 +75,7 @@ I am particularly interested in opportunities involving:
 
 ## 📊 Featured Projects
 
-Here are my main portfolio projects demonstrating practical experience across data analysis, machine learning, business intelligence, and financial data analysis.
+Here are my main portfolio projects demonstrating practical experience across **data analysis, machine learning, business intelligence, and financial data analysis**.
 
 | Project                                                                                                 | Focus                   | Key Skills                                                     |
 | ------------------------------------------------------------------------------------------------------- | ----------------------- | -------------------------------------------------------------- |
@@ -127,7 +127,7 @@ A business data analysis project using the Sample Superstore dataset to evaluate
 
 **Key Result:**
 
-The analysis identified Technology as the strongest-performing product category, while excessive discounting was associated with lower profitability. The project also identified underperforming products and geographic markets requiring further investigation.
+The analysis identified **Technology** as the strongest-performing product category, while excessive discounting was associated with lower profitability. The project also identified underperforming products and geographic markets requiring further investigation.
 
 🔗 **View Project:** [Sales Performance Analysis](https://github.com/Lamicrypto/sales-performance-analysis)
 
@@ -246,7 +246,8 @@ Project-genesis/
 │   ├── Pandas-Data-Analysis/
 │   ├── SQL-Data-Analysis/
 │   ├── telco-customer-churn-analysis/
-│   └── sales-performance-analysis/
+│   ├── sales-performance-analysis/
+│   └── financial-market-analysis/
 │
 ├── Resources/
 │
