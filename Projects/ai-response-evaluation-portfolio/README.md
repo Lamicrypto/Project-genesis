@@ -55,3 +55,36 @@ To demonstrate practical human evaluation skills that support the improvement of
 ## Author
 
 AI & Machine Learning Professional | Python | SQL | Data Analysis
+
+## Evaluation Samples
+
+This portfolio contains 13 self-directed AI response evaluation samples covering different topics and evaluation scenarios.
+
+The samples demonstrate the ability to:
+
+* Evaluate factual accuracy and identify misinformation.
+* Assess relevance, completeness, and clarity.
+* Check whether AI responses follow user instructions.
+* Compare two responses and select the better one.
+* Identify situations where both responses are poor.
+* Recognise when two responses are equally good.
+* Write professional justifications for evaluation decisions.
+* Assess responses involving technical, health, and financial information.
+
+## Evaluation Topics
+
+1. Overfitting in Machine Learning
+2. Python Loops
+3. Data Annotation
+4. SQL Primary Keys
+5. Python Lists
+6. Supervised and Unsupervised Learning
+7. Python Functions
+8. Python Creator
+9. Health Misinformation
+10. Cryptocurrency Investment Risk
+11. Poor AI Responses
+12. Equal-Quality AI Responses
+13. Overfitting Evaluation
+
+All samples are self-directed practice exercises using five evaluation criteria: Accuracy, Relevance, Completeness, Clarity, and Instruction Following.
